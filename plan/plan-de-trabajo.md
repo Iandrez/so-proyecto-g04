@@ -28,11 +28,3 @@ Nombres de las máquinas virtuales: `g04-grafica` y `g04-consola`. La versión e
 | 2 · Servicios | viernes 11 de diciembre de 2026, 11:55 p. m. | Usuarios, firewall, scripts, procesos y Docker; página «Sprint 2» y video de 4 minutos | Ambos |
 | 3 · Cierre | viernes 18 de diciembre de 2026, 11:55 p. m. | Imagen en Docker Hub, Kubernetes y sitio completo; página «Sprint 3» y video de 5 minutos | Remblan (Docker y Kubernetes) y Edward (sitio) |
 | Sustentación | sábado 19 de diciembre de 2026 | Presentación del grupo y prueba individual | Ambos |
-
-## Reglas del grupo
-
-- Cada integrante edita sus propios archivos o carpetas. Si necesita tocar uno del otro, avisa antes por el chat del grupo.
-- Cada integrante hace al menos 2 commits por sprint (1, 2 y 3), con un mensaje que diga qué cambió, por ejemplo «agrego la partición /var a sprint-1.md». No usamos mensajes como «update» o «cambios».
-- Cada uno aparece en el video de cada sprint, dice su nombre y muestra su parte en los primeros 10 segundos.
-- Grabamos los videos el día antes del cierre, con las dos VMs encendidas y el código del sprint guardado en `codigo_sprintN.txt`.
-- Si alguien no puede cumplir su parte, lo dice con tiempo y la repartimos. Si alguien deja de participar, lo anotamos aquí con la fecha.
