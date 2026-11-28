@@ -1,0 +1,43 @@
+# Proyecto Final · Sistemas Operativos 750001C
+
+Grupo 04 · Universidad del Valle, Sede Yumbo (noche) · Semestre 2026-2 · Docente: Mg. José Alexander Castañeda Muñoz
+
+## Objetivo
+
+Montar dos máquinas virtuales con Linux en VirtualBox, configurarlas, publicar en Docker Hub una imagen propia, desplegarla en Kubernetes y documentar el proceso en este sitio.
+
+## Integrantes y lo que hizo cada uno
+
+| Integrante | Parte del proyecto |
+|---|---|
+| Edward Andres Rengifo Ramos | Coordinación y repositorio · Scripts y procesos · Sitio web y videos |
+| Remblan Ernesto Erazo Almanza | Máquinas virtuales y red · Seguridad y usuarios · Docker y Kubernetes |
+
+El reparto completo, con los archivos de cada uno y las fechas, está en el [plan de trabajo](plan/plan-de-trabajo.md).
+
+## Distribuciones del grupo
+
+| VM gráfica (`g04-grafica`) | VM de consola (`g04-consola`) | Imagen base del Dockerfile |
+|---|---|---|
+| Debian 13 | AlmaLinux 10.3 | Rocky Linux 10 (`rockylinux/rockylinux:10`) |
+
+La versión elegida de cada distribución y su verificación están en la [ficha de versión](plan/ficha-version.md).
+
+## Páginas del proyecto
+
+| Página | Estado |
+|---|---|
+| Sprint 0 · Arranque: [plan de trabajo](plan/plan-de-trabajo.md) y [ficha de versión](plan/ficha-version.md) | Entregado |
+| Sprint 1 · Montaje | En construcción |
+| Sprint 2 · Servicios | Pendiente |
+| Sprint 3 · Cierre | Pendiente |
+| [Cuadro comparativo del instalador](comparativo.md) | Publicado |
+| [Declaración de uso de inteligencia artificial](ia.md) | Publicado |
+
+## Conclusiones
+
+Se completan al cierre del proyecto: un párrafo por integrante, con su nombre, de 4 a 6 líneas, sobre lo que aprendió, una dificultad con su solución y lo que haría distinto.
+
+## Repositorio
+
+[github.com/Iandrez/so-proyecto-g04](https://github.com/Iandrez/so-proyecto-g04)
