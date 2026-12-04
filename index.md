@@ -28,7 +28,7 @@ La versión elegida de cada distribución y su verificación están en la [ficha
 | Página | Estado |
 |---|---|
 | Sprint 0 · Arranque: [plan de trabajo](plan/plan-de-trabajo.md) y [ficha de versión](plan/ficha-version.md) | Entregado |
-| Sprint 1 · Montaje | En construcción |
+| [Sprint 1 · Montaje](sprint-1.md) | Entregado |
 | Sprint 2 · Servicios | Pendiente |
 | Sprint 3 · Cierre | Pendiente |
 | [Cuadro comparativo del instalador](comparativo.md) | Publicado |
