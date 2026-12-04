@@ -3,12 +3,15 @@
 ## 1. VM gráfica `g04-grafica` (Debian)
 - **Qué se hizo:** Instalación de la máquina virtual gráfica con particionado manual e instalación de dos navegadores y dos editores.
 - **Comandos:**
-  - Verificación de discos, montajes y tabla de archivos: `lsblk`, `df -h`, `cat /etc/fstab` y `date`.
+  - Verificación de discos, montajes y tabla de archivos: `date; lsblk`, `date; df -h`, `cat /etc/fstab` y `date`.
 - **Explicación del particionado:**
-  - `/`: partición raíz del sistema donde residen el kernel y los programas base.
-  - `swap`: espacio de intercambio para respaldar la memoria ante picos de carga.
-  - `/home`: espacio destinado a los directorios y archivos personales de usuario.
-- **Capturas:** *(Pendiente subir a `capturas/` con `prompt` y `date` sin recortes)*.
+  - `/` (`sda1`, 14G): partición raíz del sistema donde residen el kernel, los binarios base y los paquetes de Debian.
+  - `swap` (`sda5`, 1,9G): espacio de intercambio para respaldar la memoria ante picos de carga.
+  - `/home` (`sda6`, 9,2G): espacio destinado a los directorios y archivos personales de usuario separado del sistema.
+- **Capturas:**
+  - Evidencia de particionado y montajes en `g04-grafica` (`date; lsblk` y `date; df -h`, prompt y fecha visibles sin recortes):
+
+  ![Particionado manual en g04-grafica](WhatsApp%20Image%202026-12-04%20at%205.34.14%20PM.jpeg)
 
 ## 2. VM consola `g04-consola` (AlmaLinux)
 - **Qué se hizo:** Configuración de VM en disco de 25 GB y 2 CPU con particionado manual y verificación de herramientas (`make`, `rsync`, `curl`, `git`, `wget`).
