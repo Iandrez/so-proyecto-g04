@@ -14,15 +14,18 @@
   ![Particionado manual en g04-grafica](WhatsApp%20Image%202026-12-04%20at%205.34.14%20PM.jpeg)
 
 ## 2. VM consola `g04-consola` (AlmaLinux)
-- **Qué se hizo:** Configuración de VM en disco de 25 GB y 2 CPU con particionado manual y verificación de herramientas (`make`, `rsync`, `curl`, `git`, `wget`).
+- **Qué se hizo:** Configuración de VM en disco de 25 GB y 2 CPU con particionado manual e instalación/verificación de herramientas (`make`, `rsync`, `curl`, `git`, `wget`).
 - **Comandos:**
-  - Verificación de particiones y montajes: `lsblk`, `df -h`, `cat /etc/fstab` y `date`.
+  - Verificación de particiones, montajes, fecha y paquetes: `date; lsblk`, `date; df -h`, `date; cat /etc/fstab` y `rpm -q make rsync curl git wget`.
 - **Explicación del particionado:**
   - `/var` (10 GB): almacena datos variables como logs y datos de servicios/contenedores sin saturar `/`.
   - `/` (5 GB): contiene los archivos esenciales del sistema operativo y binarios base.
   - `swap` (1 GB): área de intercambio para memoria virtual.
   - `/home` (1 GB): almacena los datos del usuario en el sistema.
-- **Capturas:** *(Pendiente subir a `capturas/` con `prompt` y `date` sin recortes)*.
+- **Capturas:**
+  - Evidencia de particionado, montajes, fecha y paquetes en `g04-consola` (prompt y `date` visibles sin recortes):
+
+  ![Evidencia en g04-consola](image.png)
 
 ## 3 y 4. Red y SSH
 - **Qué se hizo:** Configuración de dos adaptadores por VM (NAT y red solo-anfitrión), pruebas de `ping` en ambos sentidos y conexión SSH desde `g04-grafica` hacia `g04-consola`.
