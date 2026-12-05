@@ -39,9 +39,9 @@
 
   ![Ping de g04-grafica a g04-consola](capturas/s1-red-grafica-ping.webp)
 
-  - Ping de `g04-consola` a `g04-grafica` y sesiones SSH entre las dos VMs:
+  - Ping en el otro sentido y sesiones SSH entre ambas máquinas virtuales:
 
-  ![Ping en el otro sentido y SSH](capturas/s1-red-ssh.jpg)
+  ![SSH en ambas Máquinas Virtuales](image.png)
 
 ## 5. Instantáneas, video y código
 - **Qué se hizo:** Toma de instantánea `instalacion-limpia` con cada VM apagada, registro de `codigo_sprint1.txt` y enlace del video de máximo 3 minutos.
