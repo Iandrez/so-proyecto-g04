@@ -30,7 +30,18 @@
 ## 3 y 4. Red y SSH
 - **Qué se hizo:** Configuración de dos adaptadores por VM (NAT y red solo-anfitrión), pruebas de `ping` en ambos sentidos y conexión SSH desde `g04-grafica` hacia `g04-consola`.
 - **Comandos:** `ip a`, `ping`, `ssh` y `date`.
-- **Capturas:** *(Pendiente subir a `capturas/` con `prompt` y `date` sin recortes)*.
+- **Capturas:**
+  - Segunda interfaz (`enp0s8`, red solo-anfitrión) en `g04-grafica`: con `dhclient` no disponible, se le asignó la IP `192.168.56.102/24` con `ip addr add`:
+
+  ![ip a en g04-grafica](capturas/s1-red-grafica-ip.png)
+
+  - Ping de `g04-grafica` (192.168.56.102) a `g04-consola` (192.168.56.101):
+
+  ![Ping de g04-grafica a g04-consola](capturas/s1-red-grafica-ping.webp)
+
+  - Ping de `g04-consola` a `g04-grafica` y sesiones SSH entre las dos VMs:
+
+  ![Ping en el otro sentido y SSH](capturas/s1-red-ssh.jpg)
 
 ## 5. Instantáneas, video y código
 - **Qué se hizo:** Toma de instantánea `instalacion-limpia` con cada VM apagada, registro de `codigo_sprint1.txt` y enlace del video de máximo 3 minutos.
