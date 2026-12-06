@@ -1,13 +1,14 @@
-# Sprint 2 — Sistemas Operativos (Grupo 04)
+# Sprint 2 — Servicios: Seguridad, Scripts, Procesos y Docker (Grupo 04)
 
-**Estudiante:** Rembrandt Ernesto Erazo Almanza (202569906)  
-**Programa:** Tecnología en Desarrollo de Software (3.er Semestre) — Universidad del Valle (Sede Yumbo)  
+**1er Estudiante:** Rembrandt Ernesto Erazo Almanza (202569906)  
+**2do Estudiante:** Andrés Edwar ()  
+**Programa:** Tecnología en Desarrollo de Software (3.er Semestre) – Universidad del Valle (Sede Yumbo)  
 **Entorno:** `g04-consola` (AlmaLinux, `192.168.56.101`, SSH puerto `2222`) y `g04-grafica` (Debian con XFCE, `192.168.56.102`, SSH puerto `2223`)  
 **Usuario de trabajo:** `cosyweb`
 
 ---
 
-## 1. Resumen Ejecutivo de los 8 Puntos del Sprint 2
+## 1. Resumen Ejecutivo de los Puntos del Sprint 2
 
 | Punto | Descripción Técnica | Entorno | Estado |
 | :--- | :--- | :--- | :--- |
@@ -19,10 +20,11 @@
 | **6** | Script de consola en AlmaLinux con validaciones y códigos de salida | `g04-consola` (AlmaLinux) | Completado con evidencia |
 | **7** | Gestión, monitoreo y estados de procesos en Linux | `g04-consola` / `g04-grafica` | Completado con evidencia |
 | **8** | Docker Engine activo (`29.10.1`), `cosyweb` en grupo `docker` (`994`) y `docker run hello-world` | `g04-consola` (AlmaLinux) | Completado y verificado |
+| **9** | Instantáneas, `codigo_sprint2.txt` en las VMs, scripts en el repo y video de 4 minutos | `g04-consola` / `g04-grafica` / GitHub | Pendiente video (4 min) y cierre final |
 
 ---
 
-## 2. Desarrollo Técnico y Evidencias (Puntos 1 al 8)
+## 2. Desarrollo Técnico y Evidencias (Puntos 1 al 9)
 
 ### Punto 1 — Usuarios, grupos y directorio `/srv/proyecto`
 - **Qué hicimos:** Configuramos la administración de cuentas y grupos en el sistema (`cosyweb` con privilegios administrativos vía `wheel` y usuarios/grupo `proyecto` para trabajo colaborativo) junto con el directorio compartido `/srv/proyecto`, verificando pertenencia de grupos y permisos/propiedad del directorio con marca de tiempo (`date`).
@@ -97,3 +99,8 @@
 - **Evidencia:**
 
   ![Punto 8: Docker Engine en g04-consola](../../Evidencias/sprint-2/punto-8-docker-engine-g04-consola.jpeg)
+
+### Punto 9 — Instantáneas, código del sprint y video de 4 minutos
+- **Qué hicimos:** Revisión de instantáneas de respaldo en VirtualBox (`instalacion-limpia` y puntos de control antes de cambios críticos), verificación del archivo `codigo_sprint2.txt` en las VMs con `cat` y `date`, y preparación del video de **4 minutos** en pantalla continua con ambos integrantes visibles.
+- **Comandos:** `cat codigo_sprint2.txt` y `date`.
+- **Enlace de video (4 min):** *(Agregar enlace del video de 4 minutos — pendiente de grabar y enlazar)*.
