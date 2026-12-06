@@ -32,7 +32,7 @@
 - **Evidencias:**
   - Verificación de superusuario, grupos y estructura inicial sobre `/srv/proyecto`:
 
-    ![Punto 1 - Parte 1: Superusuario y /srv/proyecto](../../Evidencias/sprint-2/punto-1-parte1-superuser-srv.jpeg)
+    ![Punto 1 - Parte 1: Superusuario y /srv/proyecto](../../Evidencias/sprint-2/punto-1-parte1-superusuario-srv.jpeg)
 
   - Comprobación de usuarios del grupo `proyecto` y permisos del directorio compartido:
 
