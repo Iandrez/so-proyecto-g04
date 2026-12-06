@@ -1,9 +1,12 @@
 # Sprint 1 — Infraestructura Base y Conectividad (Grupo 04)
+
 **1er Estudiante:** Rembrandt Ernesto Erazo Almanza (202569906)  
 **2do Estudiante:** Andrés Edwar ()  
-**Programa:** Tecnología en Desarrollo de Software (3.er Semestre) — Universidad del Valle (Sede Yumbo)  
+**Programa:** Tecnología en Desarrollo de Software (3.er Semestre) – Universidad del Valle (Sede Yumbo)  
 **Entorno:** `g04-consola` (AlmaLinux, `192.168.56.101`, SSH puerto `2222`) y `g04-grafica` (Debian con XFCE, `192.168.56.102`, SSH puerto `2223`)  
 **Usuario de trabajo:** `cosyweb`
+
+---
 
 ## 1. VM gráfica `g04-grafica` (Debian)
 - **Qué se hizo:** Instalación de la máquina virtual gráfica con particionado manual e instalación de dos navegadores y dos editores.
