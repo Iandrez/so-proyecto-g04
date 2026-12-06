@@ -11,7 +11,7 @@
 - **Capturas:**
   - Evidencia de particionado y montajes en `g04-grafica` (`date; lsblk` y `date; df -h`, prompt y fecha visibles sin recortes):
 
-  ![Particionado manual en g04-grafica](WhatsApp%20Image%202026-12-04%20at%205.34.14%20PM.jpeg)
+  ![Particionado manual en g04-grafica](Evidencias/sprint-1/s1-01-grafica-particionado.jpeg)
 
 ## 2. VM consola `g04-consola` (AlmaLinux)
 - **Qué se hizo:** Configuración de VM en disco de 25 GB y 2 CPU con particionado manual e instalación/verificación de herramientas (`make`, `rsync`, `curl`, `git`, `wget`).
@@ -25,23 +25,23 @@
 - **Capturas:**
   - Evidencia de particionado, montajes, fecha y paquetes en `g04-consola` (prompt y `date` visibles sin recortes):
 
-  ![Evidencia en g04-consola](image.png)
+  ![Evidencia en g04-consola](Evidencias/sprint-1/s1-02-consola-particionado-fstab.jpeg)
 
 ## 3 y 4. Red y SSH
 - **Qué se hizo:** Configuración de dos adaptadores por VM (NAT y red solo-anfitrión), pruebas de `ping` en ambos sentidos y conexión SSH desde `g04-grafica` hacia `g04-consola`.
 - **Comandos:** `ip a`, `ping`, `ssh` y `date`.
 - **Capturas:**
-  - Segunda interfaz (`enp0s8`, red solo-anfitrión) en `g04-grafica`: con `dhclient` no disponible, se le asignó la IP `192.168.56.102/24` con `ip addr add`:
+  - Verificación de red, `ping` y `ssh` entre máquinas virtuales:
 
-  ![ip a en g04-grafica](capturas/s1-red-grafica-ip.png)
+  ![Red, ping y SSH entre VMs](Evidencias/sprint-1/s1-03-red-ping-ssh.png)
 
-  - Ping de `g04-grafica` (192.168.56.102) a `g04-consola` (192.168.56.101):
+  - Segunda interfaz (`enp0s8`, red solo-anfitrión) en `g04-grafica` (`192.168.56.102/24`) y `ping` hacia `g04-consola` (`192.168.56.101`):
 
-  ![Ping de g04-grafica a g04-consola](capturas/s1-red-grafica-ping.webp)
+  ![ip a y ping en g04-grafica](Evidencias/sprint-1/s1-04-grafica-ip-ping.webp)
 
-  - Ping en el otro sentido y sesiones SSH entre ambas máquinas virtuales:
+  - `ping` en ambos sentidos y sesiones `ssh` entre `g04-grafica` y `g04-consola`:
 
-  ![SSH en ambas Máquinas Virtuales](image.png)
+  ![Ping y SSH bidireccional entre ambas VMs](Evidencias/sprint-1/s1-05-red-ping-ssh-bidireccional.jpg)
 
 ## 5. Instantáneas, video y código
 - **Qué se hizo:** Toma de instantánea `instalacion-limpia` con cada VM apagada, registro de `codigo_sprint1.txt` y enlace del video de máximo 3 minutos.
