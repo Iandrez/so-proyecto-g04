@@ -106,7 +106,12 @@
 - **Código del Sprint 2 (Grupo 4):** `YN04-T8FJ`, publicado por el docente en el foro «Avisos» del campus el 3 de diciembre de 2026.
 - **Evidencia:** `codigo_sprint2.txt` creado en el home de `cosyweb` en las dos VMs y mostrado con `cat` y `date` (`g04-grafica` a las 22:45:37 y `g04-consola` a las 22:46:09 del 11 de diciembre de 2026):
 
+  ### Punto 9 — Instantáneas, código del sprint y video de 4 minutos
+- **Qué hicimos:** Revisión de instantáneas de respaldo en VirtualBox (`instalacion-limpia` y puntos de control antes de cambios críticos), verificación del archivo `codigo_sprint2.txt` con el código `YN04-T8FJ` en `g04-grafica` y `g04-consola` mediante `cat` y `date`, y registro del video del sprint.
+- **Comandos:** `echo "YN04-T8FJ" > ~/codigo_sprint2.txt`, `cat ~/codigo_sprint2.txt` y `date`.
+- **Evidencia:**
+
   ![Punto 9: codigo_sprint2.txt en g04-grafica y g04-consola](../../Evidencias/sprint-2/punto-9-codigo-sprint2.jpg)
 
 - **Constancia:** [constancia-codigo-sprint2.txt](../../Evidencias/sprint-2/constancia-codigo-sprint2.txt)
-- **Enlace de video (4 min):** *(Agregar enlace del video de 4 minutos — pendiente de grabar y enlazar)*.
+- **Enlace de video (4 min):** [Video Sprint 2 — Grupo 04](https://youtu.be/0Y1nuXxtKM4?si=74FAGg80N03afHj8)
