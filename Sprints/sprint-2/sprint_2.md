@@ -99,12 +99,7 @@
 - **Evidencia:**
 
   ![Punto 8: Docker Engine en g04-consola](../../Evidencias/sprint-2/punto-8-docker-engine-g04-consola.jpeg)
-
-### Punto 9 — Instantáneas, código del sprint y video de 4 minutos
-- **Qué hicimos:** Revisión de instantáneas de respaldo en VirtualBox (`instalacion-limpia` y puntos de control antes de cambios críticos), verificación del archivo `codigo_sprint2.txt` en las VMs con `cat` y `date`, y preparación del video de **4 minutos** en pantalla continua con ambos integrantes visibles.
-- **Comandos:** `cat codigo_sprint2.txt` y `date`.
-- **Código del Sprint 2 (Grupo 4):** `YN04-T8FJ`, publicado por el docente en el foro «Avisos» del campus el 3 de diciembre de 2026.
-- **Evidencia:** `codigo_sprint2.txt` creado en el home de `cosyweb` en las dos VMs y mostrado con `cat` y `date` (`g04-grafica` a las 22:45:37 y `g04-consola` a las 22:46:09 del 11 de diciembre de 2026):
+  
 
   ### Punto 9 — Instantáneas, código del sprint y video de 4 minutos
 - **Qué hicimos:** Revisión de instantáneas de respaldo en VirtualBox (`instalacion-limpia` y puntos de control antes de cambios críticos), verificación del archivo `codigo_sprint2.txt` con el código `YN04-T8FJ` en `g04-grafica` y `g04-consola` mediante `cat` y `date`, y registro del video del sprint.
