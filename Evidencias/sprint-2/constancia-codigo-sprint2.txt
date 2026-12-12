@@ -1,0 +1,39 @@
+CONSTANCIA DEL CÓDIGO DEL SPRINT 2
+Proyecto Final · Sistemas Operativos 750001C · Grupo 04
+Universidad del Valle, Sede Yumbo (noche) · Docente: Mg. José Alexander Castañeda Muñoz
+
+Integrantes:
+- Edward Andres Rengifo Ramos (202478159)
+- Remblan Ernesto Erazo Almanza
+
+Código publicado por el docente en el campus
+(foro «Avisos», mensaje «Código del Sprint 2», 3 de diciembre de 2026):
+    Grupo 4: YN04-T8FJ
+
+Instrucción del docente:
+    En el home del usuario principal de las dos máquinas virtuales:
+        echo "CÓDIGO" > codigo_sprint2.txt
+    En el video se muestra con:
+        cat codigo_sprint2.txt
+        date
+
+Lo que se ejecutó (11 de diciembre de 2026):
+
+1) VM gráfica g04-grafica (Debian), usuario cosyweb
+   Comando:
+       echo "YN04-T8FJ" > ~/codigo_sprint2.txt && cat ~/codigo_sprint2.txt && date
+   Salida:
+       YN04-T8FJ
+       vie 11 dic 2026 22:45:37 -05
+
+2) VM de consola g04-consola (AlmaLinux), usuario cosyweb
+   Comando:
+       echo "YN04-T8FJ" > ~/codigo_sprint2.txt && cat ~/codigo_sprint2.txt && date
+   Salida:
+       YN04-T8FJ
+       Fri Dec 11 22:46:09 -05 2026
+
+Resultado:
+    El archivo codigo_sprint2.txt quedó creado en el home del usuario principal
+    de las dos VMs con el código YN04-T8FJ, y se comprobó con cat y date,
+    como lo pide el docente.
