@@ -40,7 +40,7 @@ Un párrafo por integrante, con su nombre, de 4 a 6 líneas: qué aprendió, una
 
 ### Edward Andres Rengifo Ramos
 
-Con este proyecto aprendí a gestionar versiones con Git y publicar en GitHub Pages, comprendí la diferencia entre la red NAT y la solo-anfitrión para conectar las VMs por SSH, y aprendí a identificar los estados R, S, T y Z (zombi) de los procesos en Linux. Una dificultad importante fue que la interfaz enp0s8 estaba caída sin dhclient, lo que resolvimos levantándola manualmente y asignándole la IP con ip addr add. Si lo volviera a hacer, planificaría mejor las pruebas de red y revisaría las reglas de entrega desde el inicio para ahorrar tiempo.
+Con este proyecto aprendí a usar Git para poder guardar los cambios y publicar en GitHub Pages, comprendí la diferencia que hay entre la red NAT y la solo-anfitrión para conectar las VMs por SSH, y aprendí a identificar los estados R, S, T y Z (zombi) de los procesos en Linux. Una dificultad importante fue que la interfaz enp0s8 estaba caída, lo que resolvimos levantando manualmente la interfaz y asignando la IP. Si lo volviera a hacer, planificaría mejor las pruebas de red y revisaría las reglas de entrega desde el inicio para ahorrar tiempo.
 
 ### Remblan Ernesto Erazo Almanza
 
