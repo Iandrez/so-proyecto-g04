@@ -30,13 +30,21 @@ La versión elegida de cada distribución y su verificación están en la [ficha
 | Sprint 0 · Arranque: [plan de trabajo](plan/plan-de-trabajo.md) y [ficha de versión](plan/ficha-version.md) | Entregado |
 | [Sprint 1 · Montaje](Sprints/sprint-1/sprint-1.md) | Entregado |
 | [Sprint 2 · Servicios](Sprints/sprint-2/sprint_2.md) | Entregado |
-| Sprint 3 · Cierre | Pendiente |
+| [Sprint 3 · Cierre](Sprints/sprint-3/sprint_3.md) | En curso |
 | [Cuadro comparativo del instalador](comparativo.md) | Publicado |
 | [Declaración de uso de inteligencia artificial](ia.md) | Publicado |
 
 ## Conclusiones
 
-Se completan al cierre del proyecto: un párrafo por integrante, con su nombre, de 4 a 6 líneas, sobre lo que aprendió, una dificultad con su solución y lo que haría distinto.
+Un párrafo por integrante, con su nombre, de 4 a 6 líneas: qué aprendió, una dificultad con su solución y qué haría distinto. Cada integrante escribe el suyo.
+
+### Edward Andres Rengifo Ramos
+
+_(pendiente)_
+
+### Remblan Ernesto Erazo Almanza
+
+_(pendiente)_
 
 ## Repositorio
 
